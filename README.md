@@ -1,23 +1,15 @@
-# Lettera — Releases & Installers
+# Lettera — vecchio repository delle release
 
-Qui ci sono le release pubbliche di **Lettera**, un editor di testo per chi scrive, per macOS (chip Apple e Intel), Windows e Linux.
+Dalla versione 0.2.65 Lettera, editor di testo per chi scrive (macOS, Windows e Linux), si pubblica da **[ManoloZocco/Lettera](https://github.com/ManoloZocco/Lettera)**: lì ci sono il codice, software libero con licenza GPL 3.0, e le [release](https://github.com/ManoloZocco/Lettera/releases).
 
 **Per scaricarla: [manolozocco.github.io/lettera-releases](https://manolozocco.github.io/lettera-releases/).** La pagina sceglie il file giusto per il tuo sistema e spiega come aprire Lettera la prima volta.
 
-## Dal Terminale
+Questo repository resta online per un po' perché le copie installate fino alla 0.2.64 cercano qui gli aggiornamenti: qui trovano la 0.2.65, che da quel momento si aggiorna dal repository nuovo. Le versioni fino alla 0.2.64 restano qui.
 
-Lo script scarica dall'ultima release il `.dmg` adatto al tuo Mac (chip Apple o Intel), copia Lettera nella cartella Applicazioni, le toglie l'etichetta di quarantena e la apre. Usa solo gli strumenti che macOS ha già e non cambia le impostazioni di sicurezza del Mac.
-
-```bash
-curl -fsSL https://github.com/ManoloZocco/lettera-releases/releases/latest/download/install-macos-aarch64.sh | bash
-```
-
-Per installare una versione precisa, per esempio una pre-release:
+## Dal Terminale (macOS)
 
 ```bash
-curl -fsSL -o install.sh https://github.com/ManoloZocco/lettera-releases/releases/latest/download/install-macos-aarch64.sh
-bash install.sh --tag v0.1.1-test6
-rm install.sh
+curl -fsSL https://github.com/ManoloZocco/Lettera/releases/latest/download/install-macos-aarch64.sh | bash
 ```
 
-Con un account amministratore, il tipo predefinito su un Mac personale, lo script non chiede la password: la chiede solo per sostituire una copia di Lettera installata come amministratore dalle versioni precedenti dello script. Con un account standard installa Lettera nella cartella Applicazioni dell'utente (`~/Applications`).
+Lo script scarica il `.dmg` adatto al tuo Mac (chip Apple o Intel), copia Lettera nella cartella Applicazioni, le toglie l'etichetta di quarantena e la apre. Le altre opzioni sono nel [README di Lettera](https://github.com/ManoloZocco/Lettera#readme).
